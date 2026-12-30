@@ -10,7 +10,7 @@ PY=""; for p in python3 python py; do if command -v "$p" >/dev/null 2>&1 && "$p"
 [ -n "$PY" ] || { echo "Python 3.8+ is required" >&2; exit 1; }
 if [ -d "$DEST/.git" ]; then
   # Installs made before the GitHub username changed must stop pulling from the old name.
-  case "$(git -C "$DEST" remote get-url origin)" in */Ignvvcio254/Jarvis-254-Agent*) git -C "$DEST" remote set-url origin "$REPO" ;; esac
+  case "$(git -C "$DEST" remote get-url origin | tr '[:upper:]' '[:lower:]')" in *[/:]ignvvcio254/jarvis-254-agent*) git -C "$DEST" remote set-url origin "$REPO" ;; esac
   git -C "$DEST" pull --ff-only --quiet
 else
   git clone --depth 1 --quiet "$REPO" "$DEST"

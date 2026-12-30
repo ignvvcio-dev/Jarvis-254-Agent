@@ -9,7 +9,7 @@ $py = @("python", "py", "python3") | Where-Object { (Get-Command $_ -ErrorAction
 if (-not $py) { throw "Python 3.8+ is required" }
 if (Test-Path (Join-Path $dest ".git")) {
     # Installs made before the GitHub username changed must stop pulling from the old name.
-    if ((git -C $dest remote get-url origin) -match "/Ignvvcio254/Jarvis-254-Agent") { git -C $dest remote set-url origin $repo }
+    if ((git -C $dest remote get-url origin) -match "[/:]Ignvvcio254/Jarvis-254-Agent") { git -C $dest remote set-url origin $repo }
     git -C $dest pull --ff-only --quiet
 } else {
     git clone --depth 1 --quiet $repo $dest
