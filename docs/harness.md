@@ -3,7 +3,7 @@
 > **Skill teaches · Hook enforces · Subagent isolates.**
 > A task is done when the system confirms it (exit code, test, grep, screenshot) — never because the model says so.
 
-Install as a plugin (`/plugin install jarvis-harness --marketplace Ignvvcio254/Jarvis-254-Agent`) or run
+Install as a plugin (`/plugin install jarvis-harness --marketplace ignvvcio-dev/Jarvis-254-Agent`) or run
 `python install.py`, which installs everything below and merges the hooks into `~/.claude/settings.json`
 (backup first, no duplicates, your own hooks untouched).
 

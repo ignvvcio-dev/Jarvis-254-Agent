@@ -5,11 +5,11 @@
 
 ### The open-source AI engineering co-pilot that unifies the best the community has built — into one structured, portable system.
 
-[![CI](https://github.com/Ignvvcio254/Jarvis-254-Agent/actions/workflows/ci.yml/badge.svg)](https://github.com/Ignvvcio254/Jarvis-254-Agent/actions/workflows/ci.yml)
+[![CI](https://github.com/ignvvcio-dev/Jarvis-254-Agent/actions/workflows/ci.yml/badge.svg)](https://github.com/ignvvcio-dev/Jarvis-254-Agent/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Skills](https://img.shields.io/badge/Skills-1400%2B-blueviolet)](#-skills--1400-procedural-skills)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue)](https://www.python.org/)
-[![Stars](https://img.shields.io/github/stars/Ignvvcio254/Jarvis-254-Agent?style=social)](https://github.com/Ignvvcio254/Jarvis-254-Agent/stargazers)
+[![Stars](https://img.shields.io/github/stars/ignvvcio-dev/Jarvis-254-Agent?style=social)](https://github.com/ignvvcio-dev/Jarvis-254-Agent/stargazers)
 
 **Not a replacement. Not a fork. A unification.**
 
@@ -54,23 +54,23 @@ Pick one — all three are idempotent and **never overwrite your existing config
 
 **A. Claude Code plugin** (harness only: core skills, 9 subagents, autopilot hooks)
 ```
-/plugin install jarvis-harness --marketplace Ignvvcio254/Jarvis-254-Agent
+/plugin install jarvis-harness --marketplace ignvvcio-dev/Jarvis-254-Agent
 ```
-(Older Claude Code: `/plugin marketplace add Ignvvcio254/Jarvis-254-Agent` then `/plugin install jarvis-harness@jarvis-254`.)
+(Older Claude Code: `/plugin marketplace add ignvvcio-dev/Jarvis-254-Agent` then `/plugin install jarvis-harness@jarvis-254`.)
 
 **B. One line — everything** (1400+ skills, rules, memory wiki, hooks, multi-model gateway)
 ```bash
 # macOS / Linux / WSL
-curl -fsSL https://raw.githubusercontent.com/Ignvvcio254/Jarvis-254-Agent/main/scripts/bootstrap.sh | sh
+curl -fsSL https://raw.githubusercontent.com/ignvvcio-dev/Jarvis-254-Agent/main/scripts/bootstrap.sh | sh
 ```
 ```powershell
 # Windows (PowerShell 7)
-irm https://raw.githubusercontent.com/Ignvvcio254/Jarvis-254-Agent/main/scripts/bootstrap.ps1 | iex
+irm https://raw.githubusercontent.com/ignvvcio-dev/Jarvis-254-Agent/main/scripts/bootstrap.ps1 | iex
 ```
 
 **C. Manual**
 ```bash
-git clone https://github.com/Ignvvcio254/Jarvis-254-Agent.git && cd Jarvis-254-Agent
+git clone https://github.com/ignvvcio-dev/Jarvis-254-Agent.git && cd Jarvis-254-Agent
 python install.py --dry-run   # preview
 python install.py             # install (backs up settings.json, merges hooks)
 python jarvis_doctor.py       # health check

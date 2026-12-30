@@ -4,7 +4,7 @@
 The repo keeps ONE source of truth (skills/, agents/, hooks/); the plugin is a generated
 copy so it can be installed with:
 
-    /plugin marketplace add Ignvvcio254/Jarvis-254-Agent
+    /plugin marketplace add ignvvcio-dev/Jarvis-254-Agent
     /plugin install jarvis-harness@jarvis-254
 
 Usage:  python scripts/build_plugin.py          # rebuild
@@ -63,7 +63,7 @@ def build(dest: Path) -> None:
         "description": "Objective verdicts (verify-repair), autopilot hooks, token routing, subagent "
                        "orchestration and self-improvement for Claude Code.",
         "author": {"name": "Jarvis-254-Agent contributors"},
-        "homepage": "https://github.com/Ignvvcio254/Jarvis-254-Agent",
+        "homepage": "https://github.com/ignvvcio-dev/Jarvis-254-Agent",
         "license": "MIT",
         "keywords": ["harness", "verification", "hooks", "subagents", "orchestration", "skills"],
     }, indent=2) + "\n", encoding="utf-8")

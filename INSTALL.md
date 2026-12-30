@@ -16,11 +16,11 @@
 ## Option A — Claude Code plugin (harness only)
 
 ```
-/plugin install jarvis-harness --marketplace Ignvvcio254/Jarvis-254-Agent
+/plugin install jarvis-harness --marketplace ignvvcio-dev/Jarvis-254-Agent
 ```
 Older Claude Code:
 ```
-/plugin marketplace add Ignvvcio254/Jarvis-254-Agent
+/plugin marketplace add ignvvcio-dev/Jarvis-254-Agent
 /plugin install jarvis-harness@jarvis-254
 ```
 Installs the core skills (verify-repair, token-router, scratchpad, agent-uplift, multi-cli,
@@ -33,10 +33,10 @@ remove with `/plugin uninstall jarvis-harness`.
 ## Option B — Everything, one line
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/Ignvvcio254/Jarvis-254-Agent/main/scripts/bootstrap.sh | sh   # macOS/Linux/WSL
+curl -fsSL https://raw.githubusercontent.com/ignvvcio-dev/Jarvis-254-Agent/main/scripts/bootstrap.sh | sh   # macOS/Linux/WSL
 ```
 ```powershell
-irm https://raw.githubusercontent.com/Ignvvcio254/Jarvis-254-Agent/main/scripts/bootstrap.ps1 | iex       # Windows
+irm https://raw.githubusercontent.com/ignvvcio-dev/Jarvis-254-Agent/main/scripts/bootstrap.ps1 | iex       # Windows
 ```
 Clones to `~/.jarvis-254` (`JARVIS_HOME` to change it), runs `install.py` and `jarvis_doctor.py`.
 Run it again to update.
@@ -44,7 +44,7 @@ Run it again to update.
 ## Option C — Manual
 
 ```bash
-git clone https://github.com/Ignvvcio254/Jarvis-254-Agent.git
+git clone https://github.com/ignvvcio-dev/Jarvis-254-Agent.git
 cd Jarvis-254-Agent
 python install.py --dry-run          # preview
 python install.py                    # install
